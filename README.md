@@ -7,6 +7,8 @@
 | 分类 | 课程 | 平台 | 开始日期 | 课程主页 |
 | ---- | ---- | ---- | ---- | ---- |
 | math | UC Berkeley EECS16A (Fall 2020) | YouTube | 2026-11-22 | [链接](<courses/UC Berkeley 公开课-EECS16A (Fall 2020)/README.md>) |
+| programming | MIT The Missing Semester | YouTube | 2026-12-01 | [链接](courses/programming/MIT-The%20Missing%20Semester/README.md) |
+| programming | MIT 6.100L（Python 导论） | MIT OCW | 2026-11-27 | [链接](courses/programming/MIT6.100L/README.md) |
 
 ## 已完成
 
