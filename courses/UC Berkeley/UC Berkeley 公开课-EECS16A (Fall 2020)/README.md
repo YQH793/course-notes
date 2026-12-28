@@ -25,7 +25,7 @@
 - [Lecture 1：课程介绍](notes/Lecture1.md)
 - [Lecture 2：线性方程组与高斯消元法](notes/Lecture2.md)
 - [Lecture 3：矩阵与向量运算](notes/Lecture3.md)
-- [Lecture 4](notes/Lecture4.md)（占位，笔记待补）
+- [Lecture 4](Lecture4-UC%20EECS16A.md)（占位，笔记待补）
 
 ## 总结
 
