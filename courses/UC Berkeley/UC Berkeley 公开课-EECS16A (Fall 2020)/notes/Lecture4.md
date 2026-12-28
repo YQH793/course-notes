@@ -13,3 +13,9 @@ tags:
 
 术语
 ![[Pasted image 20261221101728.png]]
+
+一个例子
+![[Pasted image 20261221103457.png]]
+
+
+# 线性相关
